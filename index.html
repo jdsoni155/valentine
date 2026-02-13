@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Yashvi ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff4d6d, #ff85a1);
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      padding: 35px 15px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 5px;
+      animation: pop 1s ease-in-out;
+    }
+
+    h2 {
+      margin-top: 30px;
+      font-size: 1.8rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      max-width: 780px;
+      margin: auto;
+      margin-bottom: 15px;
+      line-height: 1.7;
+    }
+
+    .heart {
+      font-size: 70px;
+      animation: beat 1s infinite;
+      margin: 15px 0;
+    }
+
+    button {
+      background: white;
+      color: #ff2f63;
+      border: none;
+      padding: 12px 22px;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin: 8px;
+      font-weight: bold;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+      background: #ffe3ea;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .box {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 22px;
+      border-radius: 20px;
+      max-width: 820px;
+      margin: 20px auto;
+      backdrop-filter: blur(5px);
+      box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+      text-align: left;
+    }
+
+    .box h2 {
+      text-align: center;
+      margin-top: 0;
+    }
+
+    /* Quiz */
+    .quiz-question {
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    .quiz-options button {
+      display: block;
+      width: 100%;
+      max-width: 400px;
+      margin: 8px auto;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      max-width: 850px;
+      margin: 25px auto;
+      padding: 10px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 18px;
+      border: 3px solid rgba(255,255,255,0.4);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      border: 3px solid white;
+    }
+
+    /* Popup */
+    .popup {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.7);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .popup img {
+      width: 85%;
+      max-width: 450px;
+      border-radius: 20px;
+      border: 4px solid white;
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0.5); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    .floating-heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 24px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.85;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-110vh); opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Happy Valentine’s Day Yashvi ❤️</h1>
+    <div class="heart">💖</div>
+
+    <p>
+      Hey <b>Yashvi</b> 🥺💕 <br><br>
+      It’s your boy <b>Jainil</b> 😭❤️  
+      I made this website only for you… because you deserve something special.
+    </p>
+
+    <button onclick="openSection('letterBox')">Open My Message 💌</button>
+    <button onclick="openSection('poemBox')">Read a Poem 🌹</button>
+    <button onclick="openSection('quizBox')">Take a Cute Quiz 😭</button>
+    <button onclick="openSection('proposalBox')">One Last Question 😳</button>
+
+    <!-- MESSAGE -->
+    <div id="letterBox" class="box hidden">
+      <h2>💌 My Message To You</h2>
+      <p>
+        Dear <b>Yashvi</b>, ❤️<br><br>
+
+        I don’t know when it happened, but you slowly became the best part of my day.
+        Talking to you feels like peace. Being with you feels like home.
+        <br><br>
+
+        Your smile is honestly my favorite thing in the world.
+        And your presence makes everything feel better.
+        <br><br>
+
+        I just want you to know… I’m always here for you.
+        In your good days, in your bad days, in every mood.
+        <br><br>
+
+        You’re not just my Valentine…
+        you’re someone I want in my life always. 🥺💕
+        <br><br>
+
+        With all my heart,<br>
+        <b>Jainil ❤️</b>
+      </p>
+    </div>
+
+    <!-- POEM -->
+    <div id="poemBox" class="box hidden">
+      <h2>🌹 A Poem For You</h2>
+      <p style="text-align:center;">
+        Roses are red, but none are like you,<br>
+        Every time I smile, it’s because of you.<br><br>
+
+        Your eyes are magic, your vibe is art,<br>
+        You live quietly inside my heart.<br><br>
+
+        If love was a song, you’d be my tune,<br>
+        My favorite star, my prettiest moon.<br><br>
+
+        So today I’ll say what’s always true,<br>
+        <b>Yashvi… I’m in love with you. ❤️</b>
+      </p>
+    </div>
+
+    <!-- QUIZ -->
+    <div id="quizBox" class="box hidden">
+      <h2>😳 Yashvi’s Cute Quiz</h2>
+      <p style="text-align:center;">Answer honestly or Jainil will cry 😭❤️</p>
+
+      <div id="quizArea">
+        <p class="quiz-question" id="questionText"></p>
+        <div class="quiz-options" id="optionsArea"></div>
+      </div>
+
+      <p id="quizResult" style="text-align:center; font-weight:bold;"></p>
+    </div>
+
+    <!-- PROPOSAL -->
+    <div id="proposalBox" class="box hidden">
+      <h2>💍 Yashvi... Will You Be My Valentine? 💍</h2>
+      <p style="text-align:center;">
+        I don’t want a perfect Valentine’s Day…  
+        I just want <b>you</b>. Always. ❤️
+      </p>
+
+      <div style="text-align:center;">
+        <button onclick="yesClicked()">YES 😍</button>
+        <button onclick="noClicked()">NO 🙄</button>
+      </div>
+
+      <p id="answerText" style="text-align:center; font-weight:bold;"></p>
+    </div>
+
+    <!-- GALLERY -->
+    <h2>📸 Our Cute Memories</h2>
+    <p>Click on a photo to see it bigger ❤️</p>
+
+    <div class="gallery">
+      <img src="pic1.jpg" onclick="openPopup(this.src)">
+      <img src="pic2.jpg" onclick="openPopup(this.src)">
+      <img src="pic3.jpg" onclick="openPopup(this.src)">
+      <img src="pic4.jpg" onclick="openPopup(this.src)">
+      <img src="pic5.jpg" onclick="openPopup(this.src)">
+      <img src="pic6.jpg" onclick="openPopup(this.src)">
+    </div>
+
+    <div class="footer">
+      Made with ❤️ by Jainil, only for Yashvi
+    </div>
+  </div>
+
+  <!-- Popup -->
+  <div class="popup" id="popup" onclick="closePopup()">
+    <img id="popupImg" src="">
+  </div>
+
+  <script>
+    function openSection(id) {
+      document.getElementById(id).classList.remove("hidden");
+      createHearts();
+    }
+
+    function yesClicked() {
+      document.getElementById("answerText").innerHTML =
+        "YAYYYY 😭❤️ Yashvi you said YES!! I LOVE YOU SO MUCH 💕✨ You’re my forever Valentine 😘";
+      createHearts();
+    }
+
+    function noClicked() {
+      document.getElementById("answerText").innerHTML =
+        "Wrong answer 😡💀 Yashvi click YES properly 😭❤️😂";
+    }
+
+    function createHearts() {
+      for (let i = 0; i < 25; i++) {
+        let heart = document.createElement("div");
+        heart.classList.add("floating-heart");
+        heart.innerHTML = "💗";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+          heart.remove();
+        }, 6000);
+      }
+    }
+
+    function openPopup(src) {
+      document.getElementById("popup").style.display = "flex";
+      document.getElementById("popupImg").src = src;
+    }
+
+    function closePopup() {
+      document.getElementById("popup").style.display = "none";
+    }
+
+    // QUIZ
+    const quiz = [
+      {
+        q: "1) Who is the cutest person in the world? 😳",
+        options: ["Jainil", "Yashvi", "Both", "Obviously Yashvi ❤️"],
+        correct: 3
+      },
+      {
+        q: "2) What does Jainil want the most? 🥺",
+        options: ["Money", "Sleep", "Yashvi’s love ❤️", "Pizza"],
+        correct: 2
+      },
+      {
+        q: "3) If Jainil gets sad, what should Yashvi do? 😭",
+        options: ["Ignore", "Block", "Hug him tight ❤️", "Run away"],
+        correct: 2
+      },
+      {
+        q: "4) What is Jainil’s favorite thing about Yashvi?",
+        options: ["Her smile 😍", "Her vibe ✨", "Her eyes ❤️", "All of these 😭"],
+        correct: 3
+      }
+    ];
+
+    let current = 0;
+    let score = 0;
+
+    function loadQuestion() {
+      document.getElementById("quizResult").innerHTML = "";
+      document.getElementById("questionText").innerHTML = quiz[current].q;
+
+      let optionsHTML = "";
+      quiz[current].options.forEach((opt, index) => {
+        optionsHTML += `<button onclick="chooseAnswer(${index})">${opt}</button>`;
+      });
+
+      document.getElementById("optionsArea").innerHTML = optionsHTML;
+    }
+
+    function chooseAnswer(index) {
+      if (index === quiz[current].correct) {
+        score++;
+        createHearts();
+      }
+
+      current++;
+
+      if (current < quiz.length) {
+        loadQuestion();
+      } else {
+        let msg = "";
+        if (score === quiz.length) msg = "PERFECT SCORE 😭❤️ You are officially Jainil’s soulmate 💍";
+        else if (score >= 3) msg = "OHHH 😍 Almost perfect! Jainil is blushing rn ❤️";
+        else msg = "Hmm 😡 You need to spend more time with Jainil 😂❤️";
+
+        document.getElementById("quizResult").innerHTML =
+          `Quiz Finished! Score: ${score}/${quiz.length} <br><br> ${msg}`;
+
+        document.getElementById("questionText").innerHTML = "";
+        document.getElementById("optionsArea").innerHTML = "";
+      }
+    }
+
+    loadQuestion();
+  </script>
+
+</body>
+</html>
